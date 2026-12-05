@@ -1,0 +1,51 @@
+{
+  "output": "deliverables/SkyReach_walkthrough.mp4",
+  "resolution": "1600x900",
+  "fps": 24,
+  "frames": 1314,
+  "duration_seconds": 54.75,
+  "voiceover_engine": "edge-tts (en-US-AndrewNeural)",
+  "renderer": "Live Chrome WebGL (deliverables/SkyReach_viewer.html)",
+  "chapters": [
+    {
+      "id": "overview",
+      "start_sec": 0.0,
+      "dur_sec": 8.791666666666666,
+      "n_frames": 211,
+      "speech_start_sec": 0.35,
+      "speech_dur_sec": 7.872
+    },
+    {
+      "id": "exploded",
+      "start_sec": 8.791666666666666,
+      "dur_sec": 11.291666666666666,
+      "n_frames": 271,
+      "speech_start_sec": 9.141666666666666,
+      "speech_dur_sec": 10.416
+    },
+    {
+      "id": "wedge",
+      "start_sec": 20.083333333333332,
+      "dur_sec": 10.416666666666666,
+      "n_frames": 250,
+      "speech_start_sec": 20.583333333333332,
+      "speech_dur_sec": 8.664
+    },
+    {
+      "id": "cradle",
+      "start_sec": 30.5,
+      "dur_sec": 12.625,
+      "n_frames": 303,
+      "speech_start_sec": 30.95,
+      "speech_dur_sec": 11.52
+    },
+    {
+      "id": "proof",
+      "start_sec": 43.125,
+      "dur_sec": 11.625,
+      "n_frames": 279,
+      "speech_start_sec": 43.575,
+      "speech_dur_sec": 10.104
+    }
+  ]
+}

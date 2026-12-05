@@ -1,0 +1,27 @@
+[
+  {
+    "id": "overview",
+    "speech": "Welcome to SkyReach \u2014 an all-printed cantilever phone perch built in CadQuery for a twenty-three millimeter desk, with zero metal fasteners.",
+    "audio_seconds": 7.872
+  },
+  {
+    "id": "exploded",
+    "speech": "In exploded view, nine watertight solids separate cleanly: the C-saddle truss frame, transverse wedge, pressure shoe, open-back cradle, and five captive pins and keepers.",
+    "audio_seconds": 10.416
+  },
+  {
+    "id": "wedge",
+    "speech": "To install, slip the saddle over the desk edge. Sliding the one-in-ten wedge lifts the pressure shoe against the underside, and the red pin locks it in place.",
+    "audio_seconds": 8.664
+  },
+  {
+    "id": "cradle",
+    "speech": "Twin truss arms carry the cradle across three indexed angles \u2014 zero, fifteen, and thirty degrees \u2014 with removable pins, keepers, and an eighteen-millimeter cutout for a charging cable.",
+    "audio_seconds": 11.52
+  },
+  {
+    "id": "proof",
+    "speech": "Every part passes zero-interference checks and slices in PrusaSlicer for PETG at three hundred ten grams and twenty-eight point five hours \u2014 ready now for physical testing.",
+    "audio_seconds": 10.104
+  }
+]
