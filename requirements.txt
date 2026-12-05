@@ -1,0 +1,6 @@
+cadquery==2.8.0
+trimesh==5.2.2
+matplotlib==3.11.2
+pillow==13.0.0
+playwright==1.65.3
+imageio-ffmpeg==0.8.2
