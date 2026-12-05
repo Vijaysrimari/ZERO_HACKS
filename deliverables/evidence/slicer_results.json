@@ -1,0 +1,65 @@
+[
+  {
+    "part": "01_frame",
+    "filament used [g]": "180.68",
+    "filament used [mm]": "59147.38",
+    "estimated printing time (normal mode)": "15h 20m 16s",
+    "total filament cost": "4.52"
+  },
+  {
+    "part": "02_wedge",
+    "filament used [g]": "28.13",
+    "filament used [mm]": "9208.81",
+    "estimated printing time (normal mode)": "2h 58m 26s",
+    "total filament cost": "0.70"
+  },
+  {
+    "part": "03_shoe",
+    "filament used [g]": "6.49",
+    "filament used [mm]": "2123.20",
+    "estimated printing time (normal mode)": "43m 47s",
+    "total filament cost": "0.16"
+  },
+  {
+    "part": "04_cradle",
+    "filament used [g]": "95.89",
+    "filament used [mm]": "31392.38",
+    "estimated printing time (normal mode)": "8h 47m 30s",
+    "total filament cost": "2.40"
+  },
+  {
+    "part": "05_pivot_pin",
+    "filament used [g]": "5.19",
+    "filament used [mm]": "1698.44",
+    "estimated printing time (normal mode)": "51m 50s",
+    "total filament cost": "0.13"
+  },
+  {
+    "part": "06_index_pin",
+    "filament used [g]": "2.64",
+    "filament used [mm]": "862.67",
+    "estimated printing time (normal mode)": "32m 17s",
+    "total filament cost": "0.07"
+  },
+  {
+    "part": "07_pivot_keeper",
+    "filament used [g]": "0.18",
+    "filament used [mm]": "60.49",
+    "estimated printing time (normal mode)": "2m 40s",
+    "total filament cost": "0.00"
+  },
+  {
+    "part": "08_index_keeper",
+    "filament used [g]": "0.18",
+    "filament used [mm]": "60.49",
+    "estimated printing time (normal mode)": "2m 40s",
+    "total filament cost": "0.00"
+  },
+  {
+    "part": "09_wedge_pin",
+    "filament used [g]": "0.45",
+    "filament used [mm]": "148.49",
+    "estimated printing time (normal mode)": "7m 18s",
+    "total filament cost": "0.01"
+  }
+]
