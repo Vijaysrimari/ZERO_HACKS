@@ -1,0 +1,16 @@
+{
+  "renderer": {
+    "renderer": "WebGL",
+    "version": "182",
+    "components": 9,
+    "visible": 9,
+    "colorSpace": "srgb",
+    "triangles": 16250
+  },
+  "javascript_errors": [],
+  "offline_without_network": "passed",
+  "explode_assemble_visibility_reset": "passed",
+  "edges_shadows_keyboard_png_export": "passed",
+  "mobile_no_horizontal_overflow": "passed",
+  "source": "actual STEP-derived STL geometry; normals split at 35 degrees"
+}
