@@ -1,0 +1,47 @@
+[
+  {
+    "project": "01_frame.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "02_wedge.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "03_shoe.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "04_cradle.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "05_pivot_pin.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "06_index_pin.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "07_pivot_keeper.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "08_index_keeper.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  },
+  {
+    "project": "09_wedge_pin.3mf",
+    "reload_without_external_config": "passed",
+    "slicing_exit_code": 0
+  }
+]
