@@ -1,0 +1,34 @@
+[
+  {
+    "feature": "01 Saddle",
+    "operation": "Union spine, upper contact jaw, lower wedge shelf; 32 mm throat"
+  },
+  {
+    "feature": "02 Twin truss arms",
+    "operation": "Two 8 mm webs, triangular lightening windows, cross brace"
+  },
+  {
+    "feature": "03 Fork journals",
+    "operation": "8.6 mm pivot and 5.6 mm indexing holes at 0 / 20 / 40 degrees"
+  },
+  {
+    "feature": "04 Wedge",
+    "operation": "1:10 ramp; 8 mm index pitch gives 0.8 mm vertical adjustment; horizontal lock accessed below desk"
+  },
+  {
+    "feature": "05 Pressure shoe",
+    "operation": "Horizontal desk contact; complementary ramp at nominal contact; preload requires physical calibration"
+  },
+  {
+    "feature": "06 Cradle",
+    "operation": "Open back, 18 mm charging relief, retaining lip, pivot lug and index bore"
+  },
+  {
+    "feature": "07 Captive pins",
+    "operation": "Printed pivot and index pins with transverse printed keepers; no screws"
+  },
+  {
+    "feature": "08 Assembly",
+    "operation": "Nine printed pieces including two keeper pins; desk and phone are reference objects only"
+  }
+]

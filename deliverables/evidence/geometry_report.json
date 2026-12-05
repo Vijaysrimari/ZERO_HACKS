@@ -1,0 +1,139 @@
+{
+  "units": "mm",
+  "physical_tested": false,
+  "parts": [
+    {
+      "name": "01_frame",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 165491.96,
+      "print_bounds_mm": [
+        227.99,
+        105.0,
+        50.0
+      ]
+    },
+    {
+      "name": "02_wedge",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 28964.64,
+      "print_bounds_mm": [
+        60.0,
+        90.0,
+        8.0
+      ]
+    },
+    {
+      "name": "03_shoe",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 6353.6,
+      "print_bounds_mm": [
+        38.0,
+        44.0,
+        6.0
+      ]
+    },
+    {
+      "name": "04_cradle",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 79243.25,
+      "print_bounds_mm": [
+        71.0,
+        117.0,
+        90.0
+      ]
+    },
+    {
+      "name": "05_pivot_pin",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 3322.82,
+      "print_bounds_mm": [
+        14.0,
+        14.0,
+        64.0
+      ]
+    },
+    {
+      "name": "06_index_pin",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 1393.68,
+      "print_bounds_mm": [
+        12.0,
+        12.0,
+        64.0
+      ]
+    },
+    {
+      "name": "07_pivot_keeper",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 128.55,
+      "print_bounds_mm": [
+        6.0,
+        6.0,
+        13.0
+      ]
+    },
+    {
+      "name": "08_index_keeper",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 128.55,
+      "print_bounds_mm": [
+        6.0,
+        6.0,
+        13.0
+      ]
+    },
+    {
+      "name": "09_wedge_pin",
+      "valid_brep": true,
+      "solids": 1,
+      "watertight": true,
+      "volume_mm3": 349.78,
+      "print_bounds_mm": [
+        6.0,
+        6.0,
+        26.0
+      ]
+    }
+  ],
+  "interferences": [],
+  "cradle_positions": [
+    {
+      "angle_deg": 0,
+      "frame_intersection_mm3": 0.0
+    },
+    {
+      "angle_deg": -20,
+      "frame_intersection_mm3": 0.0
+    },
+    {
+      "angle_deg": -40,
+      "frame_intersection_mm3": 0.0
+    }
+  ],
+  "reference_envelopes": {
+    "desk_thickness_mm": 23,
+    "phone_mm": [
+      9,
+      74,
+      150
+    ],
+    "desk_collisions": [],
+    "phone_collisions": []
+  }
+}
