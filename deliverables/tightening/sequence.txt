@@ -1,0 +1,5 @@
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/tightening/step_0.mp4'
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/tightening/step_1.mp4'
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/tightening/step_2.mp4'
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/tightening/step_3.mp4'
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/tightening/step_4.mp4'
