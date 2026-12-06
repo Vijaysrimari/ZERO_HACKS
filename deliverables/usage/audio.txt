@@ -1,0 +1,3 @@
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/usage/part_0.wav'
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/usage/part_1.wav'
+file 'C:/Users/ASUS/OneDrive/Documents/ChatGPT/ZERO_HACKS/deliverables/usage/part_2.wav'
