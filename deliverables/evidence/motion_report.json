@@ -1,0 +1,112 @@
+{
+  "method": "Sampled rigid-body BRep intersections; 0.05 mm3 tolerance",
+  "states": [
+    {
+      "state": "install x=80",
+      "collisions": []
+    },
+    {
+      "state": "install x=60",
+      "collisions": []
+    },
+    {
+      "state": "install x=40",
+      "collisions": []
+    },
+    {
+      "state": "install x=20",
+      "collisions": []
+    },
+    {
+      "state": "install x=0",
+      "collisions": []
+    },
+    {
+      "state": "wedge y=16",
+      "collisions": []
+    },
+    {
+      "state": "wedge y=12",
+      "collisions": []
+    },
+    {
+      "state": "wedge y=8",
+      "collisions": []
+    },
+    {
+      "state": "wedge y=4",
+      "collisions": []
+    },
+    {
+      "state": "wedge y=0",
+      "collisions": []
+    },
+    {
+      "state": "lock x=-30",
+      "collisions": []
+    },
+    {
+      "state": "lock x=-24",
+      "collisions": []
+    },
+    {
+      "state": "lock x=-18",
+      "collisions": []
+    },
+    {
+      "state": "lock x=-12",
+      "collisions": []
+    },
+    {
+      "state": "lock x=-6",
+      "collisions": []
+    },
+    {
+      "state": "lock x=0",
+      "collisions": []
+    },
+    {
+      "state": "cradle 0",
+      "collisions": []
+    },
+    {
+      "state": "cradle -5",
+      "collisions": []
+    },
+    {
+      "state": "cradle -10",
+      "collisions": []
+    },
+    {
+      "state": "cradle -15",
+      "collisions": []
+    },
+    {
+      "state": "cradle -20",
+      "collisions": []
+    },
+    {
+      "state": "cradle -25",
+      "collisions": []
+    },
+    {
+      "state": "cradle -30",
+      "collisions": []
+    },
+    {
+      "state": "cradle -35",
+      "collisions": []
+    },
+    {
+      "state": "cradle -40",
+      "collisions": []
+    }
+  ],
+  "passed": true,
+  "angle_hole_web_mm": 2.041,
+  "limits": [
+    "No contact-force, stress, creep, vibration or physical testing",
+    "User supports cradle and removes phone during angle adjustment",
+    "Horizontal wedge pin axial retention requires fitting tests"
+  ]
+}
