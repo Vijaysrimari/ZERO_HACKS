@@ -7,7 +7,7 @@ document.body.classList.add('export-mode');
 for(const i of [0,1]){meshes[i].material.transparent=true;meshes[i].material.needsUpdate=true;}
 const hud=document.createElement('div');
 hud.style.cssText='position:fixed;inset:0;pointer-events:none;font-family:Segoe UI;color:#173e4e';
-hud.innerHTML='<div style="position:absolute;left:42px;top:28px;font-size:16px;letter-spacing:3px">SKYREACH / DIGITAL ENGINEERING DEMO</div><div id="question" style="position:absolute;left:42px;top:65px;font-size:32px;font-weight:650"></div><div id="detail" style="position:absolute;left:42px;bottom:95px;font-size:23px;background:#fffffff0;padding:16px 22px;border-radius:8px"></div><div style="position:absolute;left:42px;bottom:62px;font-size:14px;background:#fffffff0;padding:4px 8px;border-radius:4px">Rigid-body motion and slicer evidence · Physical grip, retention and strength await testing</div><div id="controls" style="pointer-events:auto;position:absolute;bottom:16px;left:42px;right:42px;display:flex;gap:16px"><button id="play">Pause</button><input id="seek" type="range" min="0" max="58" step="0.01" style="width:80%"><span id="stamp"></span></div>';
+hud.innerHTML='<div style="position:absolute;left:42px;top:28px;font-size:16px;letter-spacing:3px">SKYREACH / DIGITAL ENGINEERING DEMO</div><div id="question" style="position:absolute;left:42px;top:65px;font-size:32px;font-weight:650"></div><div id="detail" style="position:absolute;left:42px;bottom:95px;font-size:23px;background:#fffffff0;padding:16px 22px;border-radius:8px"></div><div style="position:absolute;left:42px;bottom:62px;font-size:14px;background:#fffffff0;padding:4px 8px;border-radius:4px">Rigid-body motion and slicer evidence Â· Physical grip, retention and strength await testing</div><div id="controls" style="pointer-events:auto;position:absolute;bottom:16px;left:42px;right:42px;display:flex;gap:16px"><button id="play">Pause</button><input id="seek" type="range" min="0" max="58" step="0.01" style="width:80%"><span id="stamp"></span></div>';
 document.body.appendChild(hud);
 function solidBox(size,position,color){
  const m=new THREE.Mesh(new THREE.BoxGeometry(...size),new THREE.MeshStandardMaterial({color,roughness:.8}));
@@ -56,7 +56,7 @@ window.simulationFrame=function(t){
    meshes.forEach(m=>m.position.x+=mount);
    meshes[1].position.y=wedge;meshes[2].position.z=-wedge/10;meshes[8].position.x+=pin;
    phone.visible=t>16;phone.position.z=65*(1-phase(t,16,18.5));
-   detail=t<6?'Slide the preassembled saddle over the 23 mm desk':t<11?'Cutaway · sideways wedge travel raises the pressure shoe':t<16?'Insert the horizontal lock below the desk':'Sampled installation path passed · nominal contact achieved';
+   detail=t<6?'Slide the preassembled saddle over the 23 mm desk':t<11?'Cutaway Â· sideways wedge travel raises the pressure shoe':t<16?'Insert the horizontal lock below the desk':'Sampled installation path passed Â· nominal contact achieved';
    if(t>5&&t<16){pan.set(-100,0,-50);span=190;yaw=-2.05;elevation=-.15;}
  }else if(t<34){
    question='What keeps the phone seated when tilted?';
@@ -74,7 +74,7 @@ window.simulationFrame=function(t){
    phone.position.add(new THREE.Vector3(0,0,170*lift).applyQuaternion(phone.quaternion));
    grav.visible=lift<.01;
    pan.set(60,0,65);span=320;yaw=-1.3;elevation=.18;
-   detail=moving?'Support cradle · remove phone and index pin · reposition':t<25?'Rearward tilt seats the phone against the backrest':'Backrest, lower lip and side rails locate the phone · 20° / 40°';
+   detail=moving?'Support cradle Â· remove phone and index pin Â· reposition':t<25?'Rearward tilt seats the phone against the backrest':'Backrest, lower lip and side rails locate the phone Â· 20Â° / 40Â°';
  }else if(t<49){
    question='Why this print orientation?';
    meshes.forEach(m=>m.visible=false);phone.visible=false;
@@ -86,13 +86,13 @@ window.simulationFrame=function(t){
    frameMesh.position.set(125-c.x,105-c.y,-bb.min.z);
    supportObjects[index].visible=!(t>=38&&t<41);
    pan.set(67,105,-5);span=305;yaw=-1.0;elevation=.65;
-   detail=(side?'Selected side orientation':'Upright alternative')+' · '+row['filament used [g]']+' g · '+row['estimated printing time (normal mode)']+'<br><span style="font-size:17px">'+(side?'Truss webs lie in the layer plane. Orange lines are actual support toolpaths.':'Orange support toolpaths show surfaces that need support during printing.')+'</span>';
-   if(t>=38&&t<41)detail='Supports hidden · suspended layers would print into open space<br><span style="font-size:17px">Predicted risk: sagging surfaces and impaired fit. Physical failure has not been tested.</span>';
+   detail=(side?'Selected side orientation':'Upright alternative')+' Â· '+row['filament used [g]']+' g Â· '+row['estimated printing time (normal mode)']+'<br><span style="font-size:17px">'+(side?'Truss webs lie in the layer plane. Orange lines are actual support toolpaths.':'Orange support toolpaths show surfaces that need support during printing.')+'</span>';
+   if(t>=38&&t<41)detail='Supports hidden Â· suspended layers would print into open space<br><span style="font-size:17px">Predicted risk: sagging surfaces and impaired fit. Physical failure has not been tested.</span>';
  }else{
    question='Digital checks passed. Ready for fitting trials.';
    poseAngle(-20);phone.visible=true;grav.visible=true;
    pan.set(15,0,35);span=340;yaw=-1.0+(t-49)*.035;
-   detail='9 valid solids · 25 sampled motion states · 3 indexed positions<br><span style="font-size:17px">Confirm grip, pin retention, layer strength and creep on a physical print.</span>';
+   detail='9 valid solids Â· 25 sampled motion states Â· 3 indexed positions<br><span style="font-size:17px">Confirm grip, pin retention, layer strength and creep on a physical print.</span>';
  }
  document.querySelector('#question').textContent=question;
  document.querySelector('#detail').innerHTML=detail;

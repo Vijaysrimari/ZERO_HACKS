@@ -1,4 +1,5 @@
 """Regenerate the current submission visuals and simulation video."""
+
 from refresh_visuals import refresh
 from simulation_video import main
 
