@@ -1,0 +1,20 @@
+{
+  "geometry": "9 valid, single, watertight solids",
+  "assembly_intersections": 0,
+  "cradle_angles_checked": [
+    0,
+    -20,
+    -40
+  ],
+  "motion_samples_passed": 25,
+  "adjustment_samples_passed": 24,
+  "reference_desk_mm": 23,
+  "slicer_projects_checked": 9,
+  "estimated_filament_g": 319.83,
+  "estimated_print_time_hours": 29.45,
+  "estimated_material_cost_usd": 7.99,
+  "cost_basis_usd_per_kg": 25,
+  "walkthrough_duration_seconds": 58.0,
+  "physical_tests": "not performed",
+  "construction_evidence": "code-based CAD operation tree; organizer acceptance not verified"
+}
