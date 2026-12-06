@@ -1,36 +1,56 @@
 # SkyReach
 
-SkyReach is an all-printed desk-edge phone perch for a nominal 23 mm desk and a 74 Ãƒâ€” 150 Ãƒâ€” 9 mm phone. A transverse wedge raises a pressure shoe. A horizontal printed pin locks the wedge below the tabletop. The cradle indexes backward through 0Ã‚Â°, 20Ã‚Â° and 40Ã‚Â°.
+A fully printed phone perch that gives your desk some breathing room.
 
-Open **deliverables/SkyReach_simulation.html** for the real-time demonstration, with pause and scrub controls. **deliverables/SkyReach_walkthrough.mp4** is the narrated submission video. Both show the exported CAD meshes and actual slicer support toolpaths. The separate SkyReach_viewer.html supports orbiting, exploded inspection and STEP download.
+SkyReach suspends a phone beyond a desk edge using a saddle, transverse wedge, pressure shoe and indexed cradle. The current prototype uses a 23 mm desk and a 74 x 150 x 9 mm phone. Cradle positions lean backward at 0, 20 and 40 degrees.
 
-## Installation
+## Open the project
 
-1. Clean support material and inspect every bore. Check printed fit before assembly.
-2. Preassemble the cradle on the frame with its pivot, index pin and downward keepers. Leave the phone out.
-3. Place the wedge and shoe in the saddle. Withdraw the horizontal wedge lock. Start with the wedge 16 mm toward positive Y and the shoe 1.6 mm below its final position.
-4. Slide the saddle over the desk edge. Advance the wedge toward its nominal contact position.
-5. Insert the horizontal pin from the back of the saddle, below the desk. Check actual grip and pin retention with an inert dummy before using a phone.
-6. To change tilt, remove the phone, support the cradle, remove the index keeper and pin, reposition, then reinsert both. The phone leans backward into its backrest. The lower lip and side rails locate it.
-7. Withdraw the wedge lock and reverse the wedge to release.
+Extract the complete ZIP first. Open deliverables/SkyReach_viewer.html in Chrome or Edge to orbit, explode and download the assembly. Open deliverables/SkyReach_simulation.html to play or scrub the engineering demonstration. Both work offline.
 
-## Fit coupon
+The primary narrated video is deliverables/SkyReach_walkthrough.mp4, lasting 58 seconds. SkyReach_usage_narrated.mp4 shows a stylized person using the intended workspace arrangement with narration.
 
-The optional fit coupon in deliverables/fit_coupon checks four pin/bore diameter pairs before printing the frame. Its slicer estimate is 12.48 g and 1 h 36 min 20 s. See its README for the limits of this fit check.
+Editable construction is in src/build.py. CAD exports are in deliverables/models, printing STLs in deliverables/print_parts and slicer projects in deliverables/slicer. Start with submission/SUBMISSION_CHECKLIST.md for official requirements and the upload procedure. DEVPOST_DRAFT.md contains the project story.
 
-## Digital evidence
+## Assembly
 
-Nine valid single watertight solids pass nominal pairwise interference checks. The motion report evaluates 25 sampled states for installation, wedge travel, lock insertion and cradle rotation. An additional 24 sampled states check phone and fastener removal at all three indexed angles. The angle-hole ligament is 2.04 mm. Samples use a 0.05 mmÃ‚Â³ intersection threshold and cover a 400 Ãƒâ€” 600 Ãƒâ€” 23 mm desk.
+1. Remove supports and inspect bores. Use the optional fit coupon to inspect diameter fits.
+2. Preassemble the cradle using its pivot, index pin and downward keepers. Leave the phone out.
+3. Place wedge and shoe in the saddle. Withdraw the horizontal lock. The demonstration starts with the wedge 16 mm toward positive Y and the shoe 1.6 mm below nominal contact.
+4. Slide the saddle over the reference desk and advance the wedge toward contact.
+5. Insert the lock horizontally below the desk. Establish grip and retention with an inert dummy before placing a phone.
+6. To change tilt, remove the phone, support the cradle, remove the index keeper and pin, reposition, then reinsert both.
+7. Remove the horizontal lock and reverse the wedge to release.
 
-The rigid-body demonstration prescribes the motion. The checks establish sampled clearance and intended geometric seating. Clamping force, friction, axial lock retention, material strength, creep, fatigue and accessibility need physical measurements. The horizontal lock has no positive axial keeper. Do not use this prototype for vibration or overhead mounting. The nominal shoe position provides contact with no calculated preload.
+## Evidence and limits
 
-Frame orientation comparison uses the same PETG profile. Side orientation estimates 180.68 g and 15 h 20 min 16 s. Upright estimates 192.89 g and 17 h 4 min 56 s. Side orientation saves 12.21 g and 1 h 44 min 40 s and places truss webs in the layer plane. Both use supports. The video briefly hides supports to explain a predicted sagging/fit risk. No physical orientation failure or strength superiority was measured.
+| Review question | Evidence |
+| --- | --- |
+| Can the parts fit together and move through the demonstrated sequence? | evidence/geometry_report.json, motion_report.json and adjustment_report.json under deliverables |
+| Why print the frame on its side? | deliverables/orientation/comparison.json and the two slicer projects |
+| Can the CAD be edited and regenerated? | src/build.py and the rebuild commands below |
+| Are media and model exports valid? | deliverables/evidence/final_audit_report.json |
+| Does the archive match the reviewed files? | submission/SHA256.json |
+
+Nine valid single watertight solids pass nominal assembled interference checks. There are 49 sampled movement states using a 0.05 mm3 intersection threshold and a 400 x 600 x 23 mm reference desk. The angle-hole ligament is 2.04 mm.
+
+The checks cover sampled rigid-body clearance. Grip, clamping preload, axial lock retention, strength, creep and usability require physical tests. The horizontal wedge pin has no positive axial keeper. The pivot and index keepers are gravity seated. The shoe reaches nominal contact with no calculated preload. No load rating is established.
+
+The demo uses a labeled cutaway and transparent frame/wedge surfaces to reveal the shoe. Collision checks use the full desk. Unsupported-print risks are predictions. Both supported orientations sliced successfully.
+
+## Manufacturing
+
+The evaluation profile is PETG, 0.4 mm nozzle, 0.2 mm layers, five walls, 35% gyroid and supports. Re-slice for the actual printer and filament. The nine-part assembly estimates 319.83 g, 29.45 print hours and USD 7.99 of filament at USD 25/kg. Coupon, electricity, labor and failed prints are excluded.
+
+The frame on its side estimates 180.68 g and 15 h 20 min 16 s. Upright estimates 192.89 g and 17 h 4 min 56 s. Side printing saves 12.21 g and 1 h 44 min 40 s. The fit coupon estimates 12.48 g and 1 h 36 min 20 s. Its bores print vertically; horizontal assembly bores still need inspection.
 
 ## Rebuild
 
-Use the pinned requirements and official PrusaSlicer portable executable under tools/prusaslicer. Chrome at the path in the capture script and Windows SAPI supply rendering and narration.
+Install requirements.txt in a Python virtual environment. Place the official portable PrusaSlicer under tools/prusaslicer. Rendering uses Chrome at the configured path and narration uses Windows SAPI. The archive omits the environment and portable slicer application.
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe src/build.py
 .\.venv\Scripts\python.exe src/verify_motion.py
 .\.venv\Scripts\python.exe src/verify_adjustment.py
@@ -40,15 +60,11 @@ Use the pinned requirements and official PrusaSlicer portable executable under t
 .\.venv\Scripts\python.exe src/fit_coupon.py
 .\.venv\Scripts\python.exe src/build_viewer.py
 .\.venv\Scripts\python.exe src/studio.py
+.\.venv\Scripts\python.exe src/usage_video.py
+.\.venv\Scripts\python.exe src/final_audit.py
 .\.venv\Scripts\python.exe src/package.py
 ```
 
-The evaluation profile uses PETG, a 0.4 mm nozzle, 0.2 mm layers, five walls, 35% gyroid and supports. Re-slice for the actual printer. Supplied G-code is evaluation output.
+## Authorship and submission
 
-## Submission evidence
-
-The editable construction source is src/build.py. The displayed construction tree contains recorded CadQuery operations. Organizer acceptance of this code-based construction screenshot remains unresolved. The source and actual work history must be provided accurately, including AI assistance and entrant contributions.
-
-Official brief https://zero-g-hacks.devpost.com/updates/48108-zero-g-hacks-has-begun-official-secret-theme-reveal-defying-gravity
-
-The demo uses a labeled cutaway during wedge travel. The frame and wedge become transparent to reveal the pressure shoe. Desk dimensions and collision checks use the full desk geometry.
+AI assistance contributed to CAD development, code, checks, documentation and presentation. Add actual entrants and contributions in Devpost. Acceptance of the custom construction-tree screenshot is unconfirmed. Eligibility and build-window compliance require entrant confirmation. The submission guide includes sources and a draft organizer question.
