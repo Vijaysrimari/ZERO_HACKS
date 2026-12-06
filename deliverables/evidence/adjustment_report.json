@@ -1,0 +1,198 @@
+{
+  "method": "Sampled intersections at the three indexed positions",
+  "states": [
+    {
+      "angle": 0,
+      "stage": "phone",
+      "phone_lift": 40,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "phone",
+      "phone_lift": 90,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "phone",
+      "phone_lift": 170,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "keeper",
+      "phone_lift": 170,
+      "keeper_lift": 12,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "keeper",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 30,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 60,
+      "collisions": []
+    },
+    {
+      "angle": 0,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 90,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "phone",
+      "phone_lift": 40,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "phone",
+      "phone_lift": 90,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "phone",
+      "phone_lift": 170,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "keeper",
+      "phone_lift": 170,
+      "keeper_lift": 12,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "keeper",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 30,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 60,
+      "collisions": []
+    },
+    {
+      "angle": -20,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 90,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "phone",
+      "phone_lift": 40,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "phone",
+      "phone_lift": 90,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "phone",
+      "phone_lift": 170,
+      "keeper_lift": 0,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "keeper",
+      "phone_lift": 170,
+      "keeper_lift": 12,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "keeper",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 0,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 30,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 60,
+      "collisions": []
+    },
+    {
+      "angle": -40,
+      "stage": "index",
+      "phone_lift": 170,
+      "keeper_lift": 24,
+      "index_travel": 90,
+      "collisions": []
+    }
+  ],
+  "passed": true
+}
